@@ -1,0 +1,250 @@
+Group	CatalogID	Entry	CatalogLine	RecordType	Status
+Core	ASM-001	[util.asm](https://github.com/mjbrusso/util.asm) · Metin uzunluğu ve sayı dönüşümü	1041	REV-05 base record	RESEARCH_ONLY
+Core	ASM-002	[musl](https://musl.libc.org/) · Bellek kopyalama, taşıma ve doldurma	1042	REV-05 base record	RESEARCH_ONLY
+Core	ASM-003	[OpenBLAS](https://github.com/OpenMathLib/OpenBLAS) · FP32 matris ve vektör işlemleri	1043	REV-05 base record	RESEARCH_ONLY
+Core	ASM-004	[Intel ISA-L](https://github.com/intel/isa-l) · CRC ve sıkıştırma	1044	REV-05 base record	RESEARCH_ONLY
+Core	ASM-005	[Intel ISA-L Crypto](https://github.com/intel/isa-l_crypto) · Özet ve kriptografik işlemler	1045	REV-05 base record	RESEARCH_ONLY
+Core	ASM-012	[Agner Fog ASMLIB](https://agner.org/optimize/) · Bellek ve metin işlemleri	1046	REV-05 base record	RESEARCH_ONLY
+Core	ASM-013	[asm-bufferutil](https://github.com/mvogttech/asm-bufferutil) · UTF-8, Base64 ve CRC	1047	REV-05 base record	RESEARCH_ONLY
+Core	ASM-014	[libasm](https://github.com/timotif/libasm) · Temel metin ve sistem yordamları	1048	REV-05 base record	RESEARCH_ONLY
+Core	ASM-015	[nasm_c_source](https://github.com/ecoshub/nasm_c_source) · Standart işlev örnekleri	1049	REV-05 base record	RESEARCH_ONLY
+Core	ASM-017	[LinAsm source tree](https://sourceforge.net/p/linasm/linasm/ci/master/tree/source/) · Arama, sıralama, istatistik ve veri yapıları	1050	REV-05 base record	RESEARCH_ONLY
+Core	ASM-020	[studyASM](https://github.com/KaioH3/studyASM) · FP32 softmax, GELU ve normalizasyon	1051	REV-05 base record	RESEARCH_ONLY
+Core	ASM-021	[MLAsm](https://github.com/JGalego/MLAsm) · Vektör ve aktivasyon işlemleri	1052	REV-05 base record	RESEARCH_ONLY
+Core	ASM-027	[GMP](https://gmplib.org/) · Çok hassasiyetli tam sayı işlemleri	1053	REV-05 base record	RESEARCH_ONLY
+Core	R5-004	[BLAKE3](https://github.com/BLAKE3-team/BLAKE3/blob/master/c/README.md) · Dosya özeti	1054	REV-05 base record	RESEARCH_ONLY
+Platform	ASM-016	[HTTP-ASM64](https://github.com/barrettotte/HTTP-ASM64) · Soket ve HTTP örneği	1060	REV-05 base record	RESEARCH_ONLY
+Platform	ASM-023	[HeavyThing mirror](https://github.com/sfinktah/HeavyThing) · DNS ve HTTP	1061	REV-05 base record	RESEARCH_ONLY
+Platform	A32	[tile](https://github.com/isene/tile) · X11 pencere olayları	1062	REV-05 base record	RESEARCH_ONLY
+Platform	A33	[pure-linux-threads-demo](https://github.com/skeeto/pure-linux-threads-demo) · Linux iş parçacığı oluşturma	1063	REV-05 base record	RESEARCH_ONLY
+Formats	ASM-006	[FFmpeg x86 codec](https://github.com/FFmpeg/FFmpeg/tree/master/libavcodec/x86) · Ses ve video kodlama bileşenleri	1069	REV-05 base record	RESEARCH_ONLY
+Formats	ASM-007	[libjpeg-turbo](https://github.com/libjpeg-turbo/libjpeg-turbo) · JPEG dönüşümleri	1070	REV-05 base record	RESEARCH_ONLY
+Formats	ASM-008	[asmjson](https://github.com/MKuranowski/asmjson) · JSON okuma	1071	REV-05 base record	RESEARCH_ONLY
+Formats	ASM-009	[json-asm](https://github.com/sebyx07/json-asm) · JSON okuma ve yazma	1072	REV-05 base record	RESEARCH_ONLY
+Formats	ASM-010	[dav1d](https://github.com/videolan/dav1d) · AV1 görüntü işlemleri	1073	REV-05 base record	RESEARCH_ONLY
+Formats	ASM-011	[Zstandard](https://github.com/facebook/zstd) · Huffman çözme	1074	REV-05 base record	RESEARCH_ONLY
+Formats	ASM-019	[oxsv](https://github.com/rxxuzi/oxsv) · CSV tarama ve dizinleme	1075	REV-05 base record	RESEARCH_ONLY
+Formats	R5-001	[OpenH264](https://github.com/cisco/openh264) · H.264 kodlama ve çözme	1076	REV-05 base record	RESEARCH_ONLY
+Formats	R5-002	[libvpx](https://github.com/webmproject/libvpx) · VP8 ve VP9	1077	REV-05 base record	RESEARCH_ONLY
+Graphics	ASM-018	[glyph](https://github.com/isene/glyph) · Yazı tipi ve glif çizimi	1083	REV-05 base record	RESEARCH_ONLY
+Graphics	ASM-024	[frame](https://github.com/isene/frame) · 2B piksel birleştirme	1084	REV-05 base record	RESEARCH_ONLY
+Graphics	ASM-026	[baremetal](https://github.com/ujjwalvivek/baremetal) · Işın izlemeli terminal görüntüsü	1085	REV-05 base record	RESEARCH_ONLY
+Graphics	A28	[vulkasm](https://github.com/IbrahimHindawi/vulkasm) · Vulkan başlatma ve arena belleği	1086	REV-05 base record	RESEARCH_ONLY
+Graphics	A34	[L3d-engine](https://github.com/L226n/L3d-engine) · 3B çizim örneği	1087	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-003	[libass](https://github.com/libass/libass) · ASS ve SSA altyazı çizimi	1088	REV-05 base record	RESEARCH_ONLY
+Audio	ASM-022	[Libav FFT](https://github.com/libav/libav/blob/master/libavcodec/x86/fft.asm) · Spektral analiz ve FFT	1094	REV-05 base record	RESEARCH_ONLY
+Audio	A29	[asm.fm](https://github.com/whispem/asm.fm) · Ses sentezi ve efektler	1095	REV-05 base record	RESEARCH_ONLY
+UI	ASM-025	[glass](https://github.com/isene/glass) · X11 metin gösterimi	1101	REV-05 base record	RESEARCH_ONLY
+UI	A30	[spot](https://github.com/isene/spot) · Ekran üstü çizim ve işaretçi	1102	REV-05 base record	RESEARCH_ONLY
+App	A31	[show](https://github.com/isene/show) · Dosya görüntüleme akışı	1108	REV-05 base record	RESEARCH_ONLY
+Core	04	[cglm](https://github.com/recp/cglm) · Kamera, matris ve quaternion	1116	REV-05 base record	RESEARCH_ONLY
+Core	18	[C-Thread-Pool](https://github.com/Pithikos/C-Thread-Pool) · İş kuyruğu	1117	REV-05 base record	RESEARCH_ONLY
+Core	REF-001	[utf8proc](https://github.com/JuliaStrings/utf8proc) · Unicode normalleştirme	1118	REV-05 base record	RESEARCH_ONLY
+Core	REF-005	[SLEEF](https://github.com/shibatch/sleef) · Vektörel matematik	1119	REV-05 base record	RESEARCH_ONLY
+Core	REF-008	[c-utf8](https://github.com/chansen/c-utf8) · UTF-8 doğrulama ve çözme	1120	REV-05 base record	RESEARCH_ONLY
+Core	REF-010	[musl](https://musl.libc.org/) · Bellek ayırma ve sayısal dönüşüm	1121	REV-05 base record	RESEARCH_ONLY
+Core	REF-012	[libgrapheme](https://github.com/FRIGN/libgrapheme) · Karakter, kelime ve satır sınırları	1122	REV-05 base record	RESEARCH_ONLY
+Core	R5-005	[mimalloc](https://github.com/microsoft/mimalloc) · Bellek ayırma	1123	REV-05 base record	RESEARCH_ONLY
+Core	R5-006	[uthash](https://github.com/troydhanson/uthash) · Karma tablolar, listeler ve diziler	1124	REV-05 base record	RESEARCH_ONLY
+Core	R5-007	[PCRE2](https://github.com/PCRE2Project/pcre2) · Düzenli ifadeler	1125	REV-05 base record	RESEARCH_ONLY
+Core	R5-008	[libsodium](https://github.com/jedisct1/libsodium) · Şifreleme, imza, parola özeti	1126	REV-05 base record	RESEARCH_ONLY
+Core	R5-009	[OpenSSL](https://www.openssl.org/) · TLS ve kripto	1127	REV-05 base record	RESEARCH_ONLY
+Core	R5-010	[wolfSSL](https://www.wolfssl.com/products/wolfssl/) · TLS ve gömülü sistemler	1128	REV-05 base record	RESEARCH_ONLY
+Platform	01	[SDL3](https://wiki.libsdl.org/SDL3/README-platforms) · Pencere, giriş, oyun kumandası ve zaman	1134	REV-05 base record	RESEARCH_ONLY
+Platform	14	[ENet](https://github.com/lsalzman/enet) · UDP üzerinden güvenilir paket teslimi	1135	REV-05 base record	RESEARCH_ONLY
+Platform	17	[libuv](https://github.com/libuv/libuv/blob/v1.x/SUPPORTED_PLATFORMS.md) · Asenkron dosya, ağ ve zamanlayıcılar	1136	REV-05 base record	RESEARCH_ONLY
+Platform	19	[curl](https://github.com/curl/curl) · HTTP ve HTTPS aktarımı	1137	REV-05 base record	RESEARCH_ONLY
+Platform	26	[libusb](https://github.com/libusb/libusb) · USB erişimi	1138	REV-05 base record	RESEARCH_ONLY
+Platform	REF-004	[libxkbcommon](https://github.com/xkbcommon/libxkbcommon) · Klavye düzeni ve tuş birleştirme	1139	REV-05 base record	RESEARCH_ONLY
+Platform	REF-017	[Mbed TLS](https://github.com/Mbed-TLS/mbedtls) · TLS ve sertifika doğrulama	1140	REV-05 base record	RESEARCH_ONLY
+Platform	R5-011	[GLFW](https://github.com/glfw/glfw) · Masaüstünde pencere, giriş, OpenGL ve Vulkan yüzeyi	1141	REV-05 base record	RESEARCH_ONLY
+Platform	R5-012	[HIDAPI](https://github.com/libusb/hidapi) · USB ve Bluetooth HID	1142	REV-05 base record	RESEARCH_ONLY
+Platform	R5-013	[libevent](https://github.com/libevent/libevent) · Olay döngüsü, soket ve zamanlayıcı	1143	REV-05 base record	RESEARCH_ONLY
+Platform	R5-014	[c-ares](https://github.com/c-ares/c-ares) · Asenkron DNS	1144	REV-05 base record	RESEARCH_ONLY
+Platform	R5-015	[nghttp2](https://github.com/nghttp2/nghttp2) · HTTP/2 çerçeveleri ve akışları	1145	REV-05 base record	RESEARCH_ONLY
+Platform	R5-016	[libssh2](https://github.com/libssh2/libssh2) · SSH ve SFTP istemcisi	1146	REV-05 base record	RESEARCH_ONLY
+Platform	R5-017	[libwebsockets](https://github.com/warmcat/libwebsockets) · WebSocket ve HTTP olayları	1147	REV-05 base record	RESEARCH_ONLY
+Platform	R5-018	[Paho MQTT C](https://github.com/eclipse-paho/paho.mqtt.c) · Cihaz mesajlaşması, MQTT istemcisi	1148	REV-05 base record	RESEARCH_ONLY
+Platform	R5-019	[PJSIP](https://www.pjsip.org/about.htm) · SIP ve gerçek zamanlı ses	1149	REV-05 base record	RESEARCH_ONLY
+Formats	08	[cgltf](https://github.com/jkuhlmann/cgltf) · glTF ve GLB yükleme	1155	REV-05 base record	RESEARCH_ONLY
+Formats	09	[cute_headers](https://github.com/RandyGaul/cute_headers) · Aseprite ve Tiled verisi	1156	REV-05 base record	RESEARCH_ONLY
+Formats	10	[stb](https://github.com/nothings/stb) · Görüntü yükleme ve atlas yerleşimi	1157	REV-05 base record	RESEARCH_ONLY
+Formats	13	[dr_libs](https://github.com/mackron/dr_libs) · WAV, MP3 ve FLAC çözme	1158	REV-05 base record	RESEARCH_ONLY
+Formats	20	[miniz](https://github.com/richgel999/miniz) · ZIP ve DEFLATE	1159	REV-05 base record	RESEARCH_ONLY
+Formats	21	[libarchive](https://github.com/libarchive/libarchive) · Çok biçimli arşiv okuma	1160	REV-05 base record	RESEARCH_ONLY
+Formats	22	[jsmn](https://github.com/zserge/jsmn) · JSON belirteçleri	1161	REV-05 base record	RESEARCH_ONLY
+Formats	23	[libcsv](https://github.com/rgamble/libcsv) · CSV ayrıştırma	1162	REV-05 base record	RESEARCH_ONLY
+Formats	24	[libHaru](https://github.com/libharu/libharu) · PDF oluşturma	1163	REV-05 base record	RESEARCH_ONLY
+Formats	25	[libxlsxwriter](https://github.com/jmcnamara/libxlsxwriter) · XLSX raporu yazma	1164	REV-05 base record	RESEARCH_ONLY
+Formats	REF-009	[Expat](https://github.com/libexpat/libexpat) · XML okuma	1165	REV-05 base record	RESEARCH_ONLY
+Formats	REF-015	[LZ4](https://github.com/lz4/lz4) · LZ4 sıkıştırma	1166	REV-05 base record	RESEARCH_ONLY
+Formats	R5-020	[zlib](https://github.com/madler/zlib) · DEFLATE ve gzip	1167	REV-05 base record	RESEARCH_ONLY
+Formats	R5-021	[zlib-ng](https://github.com/zlib-ng/zlib-ng) · DEFLATE	1168	REV-05 base record	RESEARCH_ONLY
+Formats	R5-022	[libpng](https://www.libpng.org/pub/png/libpng.html) · PNG okuma ve yazma	1169	REV-05 base record	RESEARCH_ONLY
+Formats	R5-023	[libwebp](https://github.com/webmproject/libwebp) · WebP kodlama, çözme ve animasyon	1170	REV-05 base record	RESEARCH_ONLY
+Formats	R5-024	[libavif](https://github.com/AOMediaCodec/libavif) · AVIF görüntüleri	1171	REV-05 base record	RESEARCH_ONLY
+Formats	R5-025	[libexif](https://github.com/libexif/libexif) · Fotoğraf üstverisi okuma ve yazma	1172	REV-05 base record	RESEARCH_ONLY
+Formats	R5-026	[SDL_image](https://github.com/libsdl-org/SDL_image) · SDL ile resim yükleme	1173	REV-05 base record	RESEARCH_ONLY
+Formats	R5-027	[cJSON](https://github.com/DaveGamble/cJSON) · JSON ağacı ve serileştirme	1174	REV-05 base record	RESEARCH_ONLY
+Formats	R5-028	[yyjson](https://github.com/ibireme/yyjson) · JSON okuma ve yazma	1175	REV-05 base record	RESEARCH_ONLY
+Formats	R5-029	[MessagePack C](https://github.com/msgpack/msgpack-c) · İkili veri aktarımı	1176	REV-05 base record	RESEARCH_ONLY
+Formats	R5-030	[protobuf-c](https://github.com/protobuf-c/protobuf-c) · Protobuf	1177	REV-05 base record	RESEARCH_ONLY
+Formats	R5-031	[LibYAML](https://github.com/yaml/libyaml) · YAML olayları ve belge yazımı	1178	REV-05 base record	RESEARCH_ONLY
+Formats	R5-032	[libxml2](https://github.com/GNOME/libxml2) · XML, XPath ve HTML	1179	REV-05 base record	RESEARCH_ONLY
+Formats	R5-033	[MuPDF](https://mupdf.com/) · PDF görüntüleme ve düzenleme	1180	REV-05 base record	RESEARCH_ONLY
+Formats	R5-034	[libxls](https://github.com/libxls/libxls) · Eski Excel XLS belgelerini okuma	1181	REV-05 base record	RESEARCH_ONLY
+Formats	R5-035	[XLSX I/O](https://github.com/brechtsanders/xlsxio) · XLSX satırlarını okuma ve yazma	1182	REV-05 base record	RESEARCH_ONLY
+Formats	R5-036	[libqrencode](https://github.com/fukuchi/libqrencode) · QR kodu oluşturma	1183	REV-05 base record	RESEARCH_ONLY
+Graphics	02	[raylib](https://github.com/raysan5/raylib) · 2B ve 3B çizim	1189	REV-05 base record	RESEARCH_ONLY
+Graphics	03	[sokol](https://github.com/floooh/sokol) · GPU kaynakları ve komutlar	1190	REV-05 base record	RESEARCH_ONLY
+Graphics	REF-002	[FreeType](https://freetype.org/) · Font okuma ve rasterleştirme	1191	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-037	[Cairo](https://www.cairographics.org/) · Vektör çizimi, PDF ve görüntü yüzeyleri	1192	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-038	[NanoVG](https://github.com/memononen/nanovg) · 2B vektör çizimi	1193	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-039	[libvips](https://github.com/libvips/libvips) · Büyük görüntülerde dönüşüm	1194	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-040	[SDL_ttf](https://github.com/libsdl-org/SDL_ttf) · Font ve metin çizimi	1195	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-041	[R3D](https://github.com/Bigfoot71/r3d) · raylib için aydınlatma, gölge ve PBR	1196	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-042	[libplacebo](https://libplacebo.org/) · Video ölçekleme, renk yönetimi ve GPU filtreleri	1197	REV-05 base record	RESEARCH_ONLY
+Audio	12	[miniaudio](https://miniaud.io/) · Kayıt, miksaj ve yeniden örnekleme	1203	REV-05 base record	RESEARCH_ONLY
+Audio	REF-006	[KissFFT](https://github.com/mborgerding/kissfft) · FFT	1204	REV-05 base record	RESEARCH_ONLY
+Audio	REF-014	[PFFFT](https://github.com/marton78/pffft) · Gerçek ve karmaşık FFT	1205	REV-05 base record	RESEARCH_ONLY
+Audio	R5-043	[Opus](https://github.com/xiph/opus) · Konuşma ve müzik kodlama	1206	REV-05 base record	RESEARCH_ONLY
+Audio	R5-044	[FLAC](https://github.com/xiph/flac) · Kayıpsız ses	1207	REV-05 base record	RESEARCH_ONLY
+Audio	R5-045	[Vorbis](https://github.com/xiph/vorbis) · Vorbis ses kodlama ve çözme	1208	REV-05 base record	RESEARCH_ONLY
+Audio	R5-046	[libogg](https://github.com/xiph/ogg) · Ogg paketleri ve akış yönetimi	1209	REV-05 base record	RESEARCH_ONLY
+Audio	R5-047	[libsndfile](https://github.com/libsndfile/libsndfile) · Ses dosyalarını örnek düzeyinde okuma ve yazma	1210	REV-05 base record	RESEARCH_ONLY
+Audio	R5-048	[PortAudio](https://www.portaudio.com/) · Masaüstü ses giriş ve çıkışı	1211	REV-05 base record	RESEARCH_ONLY
+Audio	R5-049	[SDL_mixer](https://github.com/libsdl-org/SDL_mixer) · Ses kanalları, müzik ve efekt katmanı	1212	REV-05 base record	RESEARCH_ONLY
+UI	15	[Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) · Panel, düğme ve metin girişi	1218	REV-05 base record	RESEARCH_ONLY
+UI	16	[LVGL](https://github.com/lvgl/lvgl) · Dokunmatik arayüz ve odak	1219	REV-05 base record	RESEARCH_ONLY
+UI	REF-013	[FriBidi](https://github.com/fribidi/fribidi) · Çift yönlü yazı	1220	REV-05 base record	RESEARCH_ONLY
+UI	R5-050	[GTK](https://github.com/GNOME/gtk) · Masaüstü arayüzü, menüler, erişilebilirlik	1221	REV-05 base record	RESEARCH_ONLY
+UI	R5-051	[libui-ng](https://github.com/libui-ng/libui-ng) · Yerel masaüstü bileşenleri	1222	REV-05 base record	RESEARCH_ONLY
+UI	R5-052	[Clay](https://github.com/nicbarker/clay) · Arayüz yerleşimi	1223	REV-05 base record	RESEARCH_ONLY
+UI	R5-053	[MicroUI](https://github.com/rxi/microui) · Küçük editör ve araç panelleri	1224	REV-05 base record	RESEARCH_ONLY
+UI	R5-054	[LCUI](https://github.com/lc-soft/LCUI) · Masaüstü bileşenleri ve stil sistemi	1225	REV-05 base record	RESEARCH_ONLY
+Domain	05	[Flecs](https://github.com/SanderMertens/flecs) · Varlıklar ve bileşenler	1231	REV-05 base record	RESEARCH_ONLY
+Domain	06	[Box2D](https://github.com/erincatto/box2d) · 2B fizik ve çarpışma	1232	REV-05 base record	RESEARCH_ONLY
+Domain	07	[libccd](https://github.com/danfis/libccd) · 3B dışbükey çarpışma	1233	REV-05 base record	RESEARCH_ONLY
+Domain	11	[libtcod](https://github.com/libtcod/libtcod) · Izgarada yol bulma ve görüş alanı	1234	REV-05 base record	RESEARCH_ONLY
+App	REF-011	[SQLite](https://www.sqlite.org/mostdeployed.html) · Yerel kayıt ve sorgu	1240	REV-05 base record	RESEARCH_ONLY
+App	R5-055	[SQLCipher](https://github.com/sqlcipher/sqlcipher) · Şifrelenmiş SQLite	1241	REV-05 base record	RESEARCH_ONLY
+App	R5-056	[libgit2](https://github.com/libgit2/libgit2) · Yerel sürüm yönetimi ve depo verisi	1242	REV-05 base record	RESEARCH_ONLY
+Core	REF-007	[simdutf](https://github.com/simdutf/simdutf) · UTF-8, UTF-16 ve UTF-32 dönüşümü	1250	REV-05 base record	RESEARCH_ONLY
+Core	R5-057	[ICU4C](https://github.com/unicode-org/icu) · Unicode, sıralama, yerel tarih ve sayı kuralları	1251	REV-05 base record	RESEARCH_ONLY
+Core	R5-058	[GGML](https://github.com/ggml-org/ggml) · Tensör işlemleri	1252	REV-05 base record	RESEARCH_ONLY
+Platform	R5-059	[libdatachannel](https://github.com/paullouisageneau/libdatachannel) · WebRTC veri ve medya aktarımı, WebSocket	1258	REV-05 base record	RESEARCH_ONLY
+Formats	R5-060	[Assimp](https://github.com/assimp/assimp) · 3B model içe aktarma	1264	REV-05 base record	RESEARCH_ONLY
+Formats	R5-061	[libheif](https://github.com/strukturag/libheif) · HEIF ve AVIF	1265	REV-05 base record	RESEARCH_ONLY
+Formats	R5-062	[OpenEXR](https://github.com/AcademySoftwareFoundation/openexr) · HDR görüntü biçimi	1266	REV-05 base record	RESEARCH_ONLY
+Formats	R5-063	[KTX-Software](https://github.com/KhronosGroup/KTX-Software) · GPU doku kapları, libktx	1267	REV-05 base record	RESEARCH_ONLY
+Formats	R5-064	[ZXing-C++](https://github.com/zxing-cpp/zxing-cpp) · Barkod ve QR okuma	1268	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-065	[meshoptimizer](https://github.com/zeux/meshoptimizer) · 3B ağ sadeleştirme, veri yerleşimi ve LOD	1274	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-066	[bgfx](https://bkaradzic.github.io/bgfx/overview.html) · Çoklu grafik arka ucu	1275	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-067	[Skia](https://skia.org/) · 2B grafik	1276	REV-05 base record	RESEARCH_ONLY
+Graphics	R5-068	[OpenCV](https://github.com/opencv/opencv) · Görüntü işleme	1277	REV-05 base record	RESEARCH_ONLY
+Audio	R5-069	[OpenAL Soft](https://github.com/kcat/openal-soft) · Konumsal ses	1283	REV-05 base record	RESEARCH_ONLY
+UI	REF-003	[HarfBuzz](https://github.com/harfbuzz/harfbuzz) · Metin şekillendirme	1289	REV-05 base record	RESEARCH_ONLY
+UI	R5-070	[Qt](https://doc.qt.io/qt-6/supported-platforms.html) · Pencere ve bileşenler	1290	REV-05 base record	RESEARCH_ONLY
+UI	R5-071	[wxWidgets](https://github.com/wxWidgets/wxWidgets) · Yerel masaüstü arayüzü	1291	REV-05 base record	RESEARCH_ONLY
+UI	R5-072	[Dear ImGui](https://github.com/ocornut/imgui) · Editör panelleri	1292	REV-05 base record	RESEARCH_ONLY
+Domain	R5-073	[ONNX Runtime](https://onnxruntime.ai/docs/reference/compatibility.html) · Model çıkarımı	1298	REV-05 base record	RESEARCH_ONLY
+Domain	R5-074	[whisper.cpp](https://github.com/ggml-org/whisper.cpp) · Konuşma tanıma	1299	REV-05 base record	RESEARCH_ONLY
+Domain	R5-075	[ncnn](https://github.com/Tencent/ncnn) · Mobil sinir ağı çıkarımı	1300	REV-05 base record	RESEARCH_ONLY
+Domain	R5-076	[llama.cpp](https://github.com/ggml-org/llama.cpp) · Yerel dil modeli çıkarımı	1301	REV-05 base record	RESEARCH_ONLY
+Domain	R5-077	[CTranslate2](https://github.com/OpenNMT/CTranslate2) · Transformer çıkarımı	1302	REV-05 base record	RESEARCH_ONLY
+Domain	R5-078	[ODE](https://www.ode.org/) · Rijit cisim fiziği, sürtünme ve eklemler	1303	REV-05 base record	RESEARCH_ONLY
+Domain	R5-079	[Recast Navigation](https://github.com/recastnavigation/recastnavigation) · 3B yol bulma ve kalabalık simülasyonu	1304	REV-05 base record	RESEARCH_ONLY
+Domain	R5-080	[GEOS](https://github.com/libgeos/geos) · Geometrik sorgular ve kesişim	1305	REV-05 base record	RESEARCH_ONLY
+Domain	R5-081	[PROJ](https://github.com/OSGeo/PROJ) · Coğrafi koordinat dönüşümü	1306	REV-05 base record	RESEARCH_ONLY
+Domain	R5-082	[GDAL](https://github.com/OSGeo/gdal) · Harita, raster ve vektör dosyaları	1307	REV-05 base record	RESEARCH_ONLY
+App	R5-083	[DuckDB](https://github.com/duckdb/duckdb) · Gömülü analitik SQL	1313	REV-05 base record	RESEARCH_ONLY
+App	R5-084	[LevelDB](https://github.com/google/leveldb) · Anahtar ve değer depolama	1314	REV-05 base record	RESEARCH_ONLY
+App	R5-085	[RocksDB](https://github.com/facebook/rocksdb) · Kalıcı anahtar ve değer depolama	1315	REV-05 base record	RESEARCH_ONLY
+Audio	F01	libsoxr	25	REV-09 function research	RESEARCH_ONLY
+Audio	F02	libebur128	26	REV-09 function research	RESEARCH_ONLY
+Audio	F03	GStreamer	27	REV-09 function research	RESEARCH_ONLY
+Formats	F04	SafeTensors	33	REV-09 function research	RESEARCH_ONLY
+Formats	F05	GGUF	34	REV-09 function research	RESEARCH_ONLY
+Core	F06	FP32	35	REV-09 function research	RESEARCH_ONLY
+Core	F07	FP16	36	REV-09 function research	RESEARCH_ONLY
+Core	F08	INT8	37	REV-09 function research	RESEARCH_ONLY
+Core	F09	INT4	38	REV-09 function research	RESEARCH_ONLY
+Audio	F10	Acoustic Echo Cancellation	44	REV-09 function research	RESEARCH_ONLY
+Audio	F11	Audio Event Classification	45	REV-09 function research	RESEARCH_ONLY
+Audio	F12	Speaker Separation	46	REV-09 function research	RESEARCH_ONLY
+Domain	F13	Aspell	52	REV-09 function research	RESEARCH_ONLY
+Domain	F14	libvoikko	53	REV-09 function research	RESEARCH_ONLY
+Core	F15	Edlib	54	REV-09 function research	RESEARCH_ONLY
+Domain	F16	libhyphen	55	REV-09 function research	RESEARCH_ONLY
+UI	F17	Pango	61	REV-09 function research	RESEARCH_ONLY
+UI	F18	Fontconfig	62	REV-09 function research	RESEARCH_ONLY
+UI	F19	GtkSourceView	63	REV-09 function research	RESEARCH_ONLY
+UI	F20	GtkTextView	64	REV-09 function research	RESEARCH_ONLY
+Formats	F21	TMX	70	REV-09 function research	RESEARCH_ONLY
+Formats	F22	TBX	71	REV-09 function research	RESEARCH_ONLY
+Formats	F23	XLIFF	72	REV-09 function research	RESEARCH_ONLY
+Domain	F24	Concordance	78	REV-09 function research	RESEARCH_ONLY
+Domain	F25	N-gram	79	REV-09 function research	RESEARCH_ONLY
+Domain	F26	Collocation	80	REV-09 function research	RESEARCH_ONLY
+Domain	F27	Fonetik analiz	86	REV-09 function research	RESEARCH_ONLY
+Domain	F28	Morfolojik analiz	87	REV-09 function research	RESEARCH_ONLY
+Domain	F29	Semantik analiz	88	REV-09 function research	RESEARCH_ONLY
+Domain	F30	Dilbilgisi analizi	89	REV-09 function research	RESEARCH_ONLY
+Domain	F31	Lehçe analizi	90	REV-09 function research	RESEARCH_ONLY
+Formats	F32	DAPT	96	REV-09 function research	RESEARCH_ONLY
+Formats	F33	iTT	97	REV-09 function research	RESEARCH_ONLY
+Domain	F34	Profesyonel altyazı QC	98	REV-09 function research	RESEARCH_ONLY
+Core	F35	MPFR	104	REV-09 function research	RESEARCH_ONLY
+Domain	F36	Transaction Ledger	105	REV-09 function research	RESEARCH_ONLY
+Domain	F37	Change Data Capture (CDC)	106	REV-09 function research	RESEARCH_ONLY
+Domain	F38	GTIN	112	REV-09 function research	RESEARCH_ONLY
+Domain	F39	EAN	113	REV-09 function research	RESEARCH_ONLY
+Domain	F40	UPC	114	REV-09 function research	RESEARCH_ONLY
+Domain	F41	ISBN	115	REV-09 function research	RESEARCH_ONLY
+Domain	F42	GS1 GPC	116	REV-09 function research	RESEARCH_ONLY
+Domain	F43	UNSPSC	117	REV-09 function research	RESEARCH_ONLY
+Formats	F44	EDI	118	REV-09 function research	RESEARCH_ONLY
+Formats	F45	UBL	119	REV-09 function research	RESEARCH_ONLY
+Core	F46	GSL	125	REV-09 function research	RESEARCH_ONLY
+Core	F47	LIBLINEAR	126	REV-09 function research	RESEARCH_ONLY
+Core	F48	LIBSVM	127	REV-09 function research	RESEARCH_ONLY
+Core	F49	GLPK	128	REV-09 function research	RESEARCH_ONLY
+Core	F50	HiGHS	129	REV-09 function research	RESEARCH_ONLY
+Graphics	F51	Perceptual Hashing	135	REV-09 function research	RESEARCH_ONLY
+Core	F52	Deduplication	136	REV-09 function research	RESEARCH_ONLY
+Domain	F53	Forecasting	142	REV-09 function research	RESEARCH_ONLY
+Domain	F54	Anomaly Detection	143	REV-09 function research	RESEARCH_ONLY
+Core	F55	Graph Analysis	144	REV-09 function research	RESEARCH_ONLY
+Domain	F56	Data Provenance	145	REV-09 function research	RESEARCH_ONLY
+Core	F57	Multi-Criteria Ranking	146	REV-09 function research	RESEARCH_ONLY
+Domain	K01	[libpostal](https://github.com/openvenues/libpostal) · Adres metnini ülke, şehir ve sokak alanlarına ayırma	266	REV-08 library candidate	RESEARCH_ONLY
+Domain	K02	[Hunspell](https://github.com/hunspell/hunspell) · Ek kurallı yazım denetimi ve öneri, genel kök bulmanın ötesinde	267	REV-08 library candidate	RESEARCH_ONLY
+Audio	K03	[PocketSphinx](https://github.com/cmusphinx/pocketsphinx) · Bilinen metni konuşmayla hizalama, ikinci geçişte fonem zamanları	273	REV-08 library candidate	RESEARCH_ONLY
+Audio	K04	[libsamplerate](https://github.com/libsndfile/libsamplerate) · Akış sırasında örnekleme oranını değiştirme ve durum saklama	274	REV-08 library candidate	RESEARCH_ONLY
+Formats	K05	[libcaption](https://github.com/szatmary/libcaption) · CEA-608 metni ve H.264 SEI taşıması	280	REV-08 library candidate	RESEARCH_ONLY
+Formats	K06	[libaribcaption](https://github.com/xqq/libaribcaption) · ARIB STD-B24 yayın altyazılarını çözme ve çizme	281	REV-08 library candidate	RESEARCH_ONLY
+Domain	K07	[TA-Lib](https://github.com/TA-Lib/ta-lib) · Zaman serisinden RSI, MACD ve hareketli ortalamalar	287	REV-08 library candidate	RESEARCH_ONLY
+Domain	K08	[LibOFX](https://github.com/libofx/libofx) · OFX ve QFX banka hareketlerini olaylar halinde okuma	288	REV-08 library candidate	RESEARCH_ONLY
+Core	K09	[CRoaring](https://github.com/RoaringBitmap/CRoaring) · Ürün kimliklerini sıkıştırılmış kümelerde kesiştirme ve sayma	294	REV-08 library candidate	RESEARCH_ONLY
+Core	K10	[nanoarrow](https://github.com/apache/arrow-nanoarrow) · Sütun tamponlarını ve sahiplik bilgisini Arrow C üzerinden paylaşma	295	REV-08 library candidate	RESEARCH_ONLY
+Core	K11	[TRE](https://github.com/laurikari/tre) · Yazım hatası içeren düzenli ifade eşleşmesi, maliyet sınırı	301	REV-08 library candidate	RESEARCH_ONLY
+Core	K12	[Hyperscan](https://github.com/intel/hyperscan) · Tek akışta çok sayıda ifadeyi birlikte tarama	302	REV-08 library candidate	RESEARCH_ONLY
+Formats	K13	[HDF5](https://github.com/HDFGroup/hdf5) · Büyük çok boyutlu dizileri parça ve alt bölge bazında saklama	308	REV-08 library candidate	RESEARCH_ONLY
+Formats	K14	[netCDF-C](https://github.com/Unidata/netcdf-c) · Adlandırılmış eksen, değişken ve niteliklerle seri arşivi	309	REV-08 library candidate	RESEARCH_ONLY
+Platform	K15	[ngtcp2](https://github.com/ngtcp2/ngtcp2) · QUIC bağlantısı, akış ve kayıp yönetimi	315	REV-08 library candidate	RESEARCH_ONLY
+Platform	K16	[nghttp3](https://github.com/ngtcp2/nghttp3) · HTTP/3 çerçeveleri ve QPACK başlık yönetimi	316	REV-08 library candidate	RESEARCH_ONLY
+Platform	K17	[Intel Multi-Buffer Crypto](https://github.com/intel/intel-ipsec-mb) · Birden fazla tamponda AES ve kimlik doğrulama işlemleri	322	REV-08 library candidate	RESEARCH_ONLY
+Platform	K18	[Argon2 referansı](https://github.com/P-H-C/phc-winner-argon2) · Paroladan bellek maliyetli anahtar türetme ve doğrulama	323	REV-08 library candidate	RESEARCH_ONLY
+Platform	K19	[libfido2](https://github.com/Yubico/libfido2) · USB doğrulayıcıdan FIDO iddiası alma ve denetleme	324	REV-08 library candidate	RESEARCH_ONLY
+Domain	K20	[libunibreak](https://github.com/adah1972/libunibreak) · UTF-8 satır, sözcük ve grafem sınırlarını ayrı dizilere aktarma	330	REV-08 library candidate	RESEARCH_ONLY
+Graphics	K21	[libgd](https://github.com/libgd/libgd) · Sunucuda metin ve şekillerden raster grafik üretimi	336	REV-08 library candidate	RESEARCH_ONLY
+Graphics	K22	[Graphviz libgvc](https://graphviz.org/docs/library/) · İlişki ağını otomatik yerleştirip çizim verisi üretme	337	REV-08 library candidate	RESEARCH_ONLY
+Formats	K23	[libzip](https://libzip.org/) · Belge paketinde tek girdiyi değiştirme ve arşivi yeniden kapatma	343	REV-08 library candidate	RESEARCH_ONLY
+Formats	K24	[QPDF](https://github.com/qpdf/qpdf) · PDF sayfa nesnelerini inceleme ve içerik akışını yeniden düzenleme	344	REV-08 library candidate	RESEARCH_ONLY
+Platform	K25	[hwloc](https://github.com/open-mpi/hwloc) · CPU, önbellek, NUMA ve aygıt yakınlığını topoloji ağacı olarak alma	350	REV-08 library candidate	RESEARCH_ONLY
+Platform	K26	[libnuma](https://github.com/numactl/numactl) · Bellek ayırmayı NUMA düğümlerine yönlendirme	351	REV-08 library candidate	RESEARCH_ONLY
+Platform	K27	[libunwind](https://github.com/libunwind/libunwind) · x86-64 yazmaç bağlamını yakalama ve çağrı zincirinde ilerleme	357	REV-08 library candidate	RESEARCH_ONLY
+Platform	K28	[libbacktrace](https://github.com/ianlancetaylor/libbacktrace) · Program sayacını dosya, satır ve işlev adına eşleme	358	REV-08 library candidate	RESEARCH_ONLY
+Platform	K29	[libsolv](https://github.com/openSUSE/libsolv) · Paket bağımlılıklarında çakışma ve sürüm çözümü	364	REV-08 library candidate	RESEARCH_ONLY
+Platform	K30	[libostree](https://github.com/ostreedev/ostree) · İçerik adresli Linux sistem ağacı ve sürüm geri alma	365	REV-08 library candidate	RESEARCH_ONLY
+Platform	K31	[PAPI](https://github.com/icl-utk-edu/papi) · Donanım olaylarının sayaç kümeleri ve anlamlarını belgelemek	371	REV-08 library candidate	RESEARCH_ONLY
